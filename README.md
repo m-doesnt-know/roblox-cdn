@@ -1,1 +1,4 @@
-# roblox-cdn
+{
+  "message": "It works!",
+  "speed": 50
+}
